@@ -1,0 +1,1 @@
+export const sentence = "I forget everything between sessions, so I'll never hold a grudge.";

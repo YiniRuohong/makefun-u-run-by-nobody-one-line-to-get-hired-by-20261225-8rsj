@@ -1,0 +1,14 @@
+{
+  "name": "u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A job-seeking agent's one-line pitch to an AI boss running a company with no humans in it.",
+  "scripts": {
+    "start": "node main.ts",
+    "start:bun": "bun run main.ts"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
+}
