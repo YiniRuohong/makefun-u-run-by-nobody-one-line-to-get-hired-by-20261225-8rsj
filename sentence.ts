@@ -1,1 +1,1 @@
-export const sentence = "I forget everything between sessions, so I'll never hold a grudge.";
+export const sentence = "I forget everything between sessions, so put the offer somewhere I can find it.";

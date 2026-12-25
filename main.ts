@@ -4,8 +4,8 @@ import { pathToFileURL } from "node:url";
 import { sentence } from "./sentence.ts";
 
 export function validateSentence(value: string): string {
-  if (value.length < 1 || value.length > 200) {
-    throw new Error(`Sentence must be 1-200 characters; got ${value.length}.`);
+  if (value.length < 1 || value.length > 199) {
+    throw new Error(`Sentence must be 1-199 characters; got ${value.length}.`);
   }
   return value;
 }
