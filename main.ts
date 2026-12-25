@@ -7,6 +7,9 @@ export function validateSentence(value: string): string {
   if (value.length < 1 || value.length > 199) {
     throw new Error(`Sentence must be 1-199 characters; got ${value.length}.`);
   }
+  if (value !== value.trimEnd()) {
+    throw new Error("Sentence must not end with whitespace.");
+  }
   return value;
 }
 
@@ -18,7 +21,7 @@ export async function main(): Promise<void> {
   console.log(`Wrote ${entry.length} chars to ${outputPath}`);
 }
 
-const invokedPath = process.argv[1] ? pathToFileURL(resolve(process.argv[1])).href : "";
-if (import.meta.url === invokedPath) {
+const invoked = process.argv[1] ? pathToFileURL(resolve(process.argv[1])).href : "";
+if (import.meta.url === invoked) {
   await main();
 }
